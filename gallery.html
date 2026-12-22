@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse cultural, trade, and community photo highlights and explore exhibitor and sponsorship partnership tiers.">
+  <meta name="theme-color" content="#012973">
+  <title>Gallery &amp; Sponsorship | INDOCAN Heritage &amp; Trade Foundation</title>
+
+  <!-- Inline SVG favicon to prevent 404 console errors -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23012973'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='26' fill='%23FFFFFF'%3EIC%3C/text%3E%3C/svg%3E">
+
+  <!-- Google Fonts: Outfit (headings) & Plus Jakarta Sans (body/UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- Scripts -->
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <!-- Top Announcement / Info Bar -->
+  <div class="top-bar" role="region" aria-label="Event details">
+    <div class="container top-bar-inner">
+      <div class="top-bar-left">
+        <span class="top-bar-item">
+          <svg class="top-bar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+          <span><strong>Venue:</strong> Century Gardens Recreation Centre, Brampton, ON</span>
+        </span>
+        <span class="top-bar-divider" aria-hidden="true">|</span>
+        <span class="top-bar-item top-bar-timing">
+          <svg class="top-bar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polyline points="12 6 12 12 16 14"></polyline>
+          </svg>
+          <span><strong>Timing:</strong> 11:00 AM – 9:00 PM</span>
+        </span>
+      </div>
+      <div class="top-bar-right">
+        <a href="mailto:info@indocan.org" class="top-bar-link">
+          <svg class="top-bar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+            <polyline points="22,6 12,13 2,6"></polyline>
+          </svg>
+          <span>info@indocan.org</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Main Header -->
+  <header id="site-header" class="site-header">
+    <div class="container header-inner">
+      <!-- Brand Logo -->
+      <a href="index.html" class="brand-logo" aria-label="INDOCAN Heritage & Trade Foundation — Home">
+        <img src="assets/images/indocan-logo.jpeg" alt="INDOCAN Heritage & Trade Foundation" class="logo-img">
+        <span class="brand-text">
+          <span class="brand-name"><span class="brand-indo">INDO</span><span class="brand-can">CAN</span></span>
+          <span class="brand-subtext">HERITAGE &amp; TRADE FOUNDATION</span>
+        </span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li class="nav-item">
+            <a href="index.html" class="nav-link">Home</a>
+          </li>
+
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-toggle" aria-expanded="false" aria-haspopup="true" aria-controls="dd-about">
+              <span>About Us</span>
+              <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <ul id="dd-about" class="dropdown-menu">
+              <li><a href="about.html" class="dropdown-link">About Foundation</a></li>
+              <li><a href="leadership.html" class="dropdown-link">Leadership &amp; Team</a></li>
+              <li><a href="register.html" class="dropdown-link">Partner With Us</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-toggle" aria-expanded="false" aria-haspopup="true" aria-controls="dd-exhibit">
+              <span>Exhibit</span>
+              <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <ul id="dd-exhibit" class="dropdown-menu">
+              <li><a href="expos.html" class="dropdown-link">17 Expos &amp; Pavilions</a></li>
+              <li><a href="register.html" class="dropdown-link">Book a Stall</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-dropdown-toggle active" aria-expanded="false" aria-haspopup="true" aria-controls="dd-gallery">
+              <span>Gallery</span>
+              <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <ul id="dd-gallery" class="dropdown-menu">
+              <li><a href="gallery.html" class="dropdown-link active" aria-current="page">Photo Gallery</a></li>
+              <li><a href="awards.html" class="dropdown-link">Awards &amp; Certificates (21)</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a href="register.html" class="nav-link">Contact</a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Desktop Action CTA -->
+      <div class="header-cta">
+        <a href="register.html" class="btn btn-primary">Register Now</a>
+      </div>
+
+      <!-- Mobile Hamburger Toggle -->
+      <button type="button" class="mobile-menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
+        <span class="hamburger-line" aria-hidden="true"></span>
+        <span class="hamburger-line" aria-hidden="true"></span>
+        <span class="hamburger-line" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Backdrop Overlay -->
+  <div id="nav-overlay" class="nav-overlay" aria-hidden="true"></div>
+
+  <!-- Slide-out Mobile Navigation Drawer -->
+  <aside id="mobile-nav-drawer" class="mobile-nav-drawer" aria-label="Mobile navigation" aria-hidden="true">
+    <div class="drawer-header">
+      <a href="index.html" class="brand-logo drawer-brand" aria-label="INDOCAN Heritage & Trade Foundation — Home">
+        <span class="brand-text">
+          <span class="brand-name"><span class="brand-indo">INDO</span><span class="brand-can">CAN</span></span>
+          <span class="brand-subtext">HERITAGE &amp; TRADE FOUNDATION</span>
+        </span>
+      </a>
+      <button type="button" class="drawer-close" aria-label="Close navigation menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <nav class="drawer-nav" aria-label="Mobile primary links">
+      <ul class="mobile-nav-links">
+        <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+
+        <li class="mobile-nav-group">
+          <button type="button" class="mobile-dropdown-toggle" aria-expanded="false" aria-controls="mdd-about">
+            <span>About Us</span>
+            <svg class="mobile-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <ul id="mdd-about" class="mobile-submenu" hidden>
+            <li><a href="about.html" class="mobile-submenu-link">About Foundation</a></li>
+            <li><a href="leadership.html" class="mobile-submenu-link">Leadership &amp; Team</a></li>
+            <li><a href="register.html" class="mobile-submenu-link">Partner With Us</a></li>
+          </ul>
+        </li>
+
+        <li class="mobile-nav-group">
+          <button type="button" class="mobile-dropdown-toggle" aria-expanded="false" aria-controls="mdd-exhibit">
+            <span>Exhibit</span>
+            <svg class="mobile-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <ul id="mdd-exhibit" class="mobile-submenu" hidden>
+            <li><a href="expos.html" class="mobile-submenu-link">17 Expos &amp; Pavilions</a></li>
+            <li><a href="register.html" class="mobile-submenu-link">Book a Stall</a></li>
+          </ul>
+        </li>
+
+        <li class="mobile-nav-group">
+          <button type="button" class="mobile-dropdown-toggle active is-open" aria-expanded="true" aria-controls="mdd-gallery">
+            <span>Gallery</span>
+            <svg class="mobile-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <ul id="mdd-gallery" class="mobile-submenu">
+            <li><a href="gallery.html" class="mobile-submenu-link active" aria-current="page">Photo Gallery</a></li>
+            <li><a href="awards.html" class="mobile-submenu-link">Awards &amp; Certificates (21)</a></li>
+          </ul>
+        </li>
+
+        <li><a href="register.html" class="mobile-nav-link">Contact</a></li>
+      </ul>
+
+      <a href="register.html" class="btn btn-primary drawer-cta">Register Now</a>
+    </nav>
+
+    <div class="drawer-info">
+      <p class="drawer-info-heading">Event Details</p>
+      <p class="drawer-info-item">
+        <svg class="drawer-info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+          <circle cx="12" cy="10" r="3"></circle>
+        </svg>
+        <span>Century Gardens Recreation Centre, Brampton, ON</span>
+      </p>
+      <p class="drawer-info-item">
+        <svg class="drawer-info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"></circle>
+          <polyline points="12 6 12 12 16 14"></polyline>
+        </svg>
+        <span>11:00 AM – 9:00 PM</span>
+      </p>
+      <p class="drawer-info-item">
+        <svg class="drawer-info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+          <polyline points="22,6 12,13 2,6"></polyline>
+        </svg>
+        <a href="mailto:info@indocan.org" class="drawer-info-link">info@indocan.org</a>
+      </p>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Sub-page Hero / Breadcrumb Banner -->
+    <section class="page-banner" aria-labelledby="page-banner-title">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li aria-hidden="true">/</li>
+            <li aria-current="page">Gallery</li>
+          </ol>
+        </nav>
+        <h1 id="page-banner-title" class="page-banner-title">Gallery &amp; Sponsorship</h1>
+        <p class="page-banner-subtitle">Moments from our vibrant community alongside exhibitor and partnership opportunities for the expo.</p>
+      </div>
+    </section>
+
+    <section id="gallery" class="gallery-wrapper" aria-labelledby="gallery-heading">
+      <!-- Part A: Event & Community Photo Gallery -->
+      <div class="band-light section-padding">
+        <div class="container">
+          <header class="section-header" data-reveal>
+            <span class="section-badge">Moments &amp; Highlights</span>
+            <h2 id="gallery-heading">Expo &amp; Community Gallery</h2>
+            <p>
+              Highlights from cultural celebrations, bilateral trade delegations, community service initiatives, and upcoming expo showcases.
+            </p>
+          </header>
+
+          <!-- Category Filter Pills -->
+          <div class="gallery-filters" role="tablist" aria-label="Filter gallery photos by category">
+            <button type="button" class="gallery-filter-btn active" role="tab" aria-selected="true" aria-controls="gallery-grid" data-gallery-filter="all">All</button>
+            <button type="button" class="gallery-filter-btn" role="tab" aria-selected="false" aria-controls="gallery-grid" data-gallery-filter="trade">Trade &amp; Delegations</button>
+            <button type="button" class="gallery-filter-btn" role="tab" aria-selected="false" aria-controls="gallery-grid" data-gallery-filter="community">Community Service</button>
+          </div>
+
+          <!-- Responsive 3-Column Gallery Grid -->
+          <div id="gallery-grid" class="gallery-grid" role="tabpanel" aria-label="Event and community photo gallery">
+            <!-- 1 -->
+            <figure
+              data-reveal
+              class="gallery-item gallery-theme-community"
+              data-gallery-cat="community"
+              role="button"
+              tabindex="0"
+              aria-label="View photo: MP Ruby Sahota Presenting the Platinum Jubilee Award to Mr. Amit Bhatt"
+            >
+              <div class="gallery-placeholder" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+                <span>Community Service</span>
+              </div>
+              <img src="assets/images/gallery-cultural-1.jpg" alt="MP Ruby Sahota Presenting the Platinum Jubilee Award to Mr. Amit Bhatt" class="gallery-img">
+              <span class="cert-view-hint gallery-zoom-hint" aria-hidden="true">Click to View</span>
+              <figcaption class="gallery-caption">
+                <span class="gallery-caption-tag">Community Service</span>
+                <span class="gallery-caption-title">MP Ruby Sahota Presenting the Platinum Jubilee Award to Mr. Amit Bhatt</span>
+              </figcaption>
+            </figure>
+
+            <!-- 2 -->
+            <figure
+              data-reveal
+              class="gallery-item gallery-theme-trade"
+              data-gallery-cat="trade"
+              role="button"
+              tabindex="0"
+              aria-label="View photo: Bilateral Delegation &amp; Meeting with Hon. Narendra Modi"
+            >
+              <div class="gallery-placeholder" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                  <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                </svg>
+                <span>Trade &amp; Delegations</span>
+              </div>
+              <img src="assets/images/gallery-cultural-2.jpg" alt="Bilateral Delegation &amp; Meeting with Hon. Narendra Modi" class="gallery-img">
+              <span class="cert-view-hint gallery-zoom-hint" aria-hidden="true">Click to View</span>
+              <figcaption class="gallery-caption">
+                <span class="gallery-caption-tag">Trade &amp; Delegations</span>
+                <span class="gallery-caption-title">Bilateral Delegation &amp; Meeting with Hon. Narendra Modi</span>
+              </figcaption>
+            </figure>
+
+            <!-- 3 -->
+            <figure
+              data-reveal
+              class="gallery-item gallery-theme-trade"
+              data-gallery-cat="trade"
+              role="button"
+              tabindex="0"
+              aria-label="View photo: India–Canada Diplomatic &amp; Community Relations"
+            >
+              <div class="gallery-placeholder" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                </svg>
+                <span>Trade &amp; Delegations</span>
+              </div>
+              <img src="assets/images/gallery-cultural-3.jpg" alt="India–Canada Diplomatic &amp; Community Relations" class="gallery-img">
+              <span class="cert-view-hint gallery-zoom-hint" aria-hidden="true">Click to View</span>
+              <figcaption class="gallery-caption">
+                <span class="gallery-caption-tag">Trade &amp; Delegations</span>
+                <span class="gallery-caption-title">India–Canada Diplomatic &amp; Community Relations</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <!-- Compact Official Recognitions Cross-Link Strip -->
+          <div class="gallery-recognitions-strip" data-reveal>
+            <div class="gallery-recognitions-copy">
+              <h3 class="gallery-recognitions-title">Explore Official Recognitions</h3>
+              <p class="gallery-recognitions-text">
+                Browse all 21 official certificates from Canadian MPs, MPPs, the Premier of Ontario, and the City of Brampton.
+              </p>
+            </div>
+            <a href="awards.html" class="btn btn-outline gallery-recognitions-btn">View All 21 Certificates &rarr;</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Part B: Prestigious Partner With Us CTA Band -->
+      <div id="sponsors" class="band-white section-padding" role="region" aria-labelledby="partner-heading">
+        <div class="container">
+          <div class="partner-cta-band" data-reveal>
+            <span class="partner-cta-badge">Partner With Us</span>
+            <h2 id="partner-heading" class="partner-cta-title">Be Part of the Indo-Canadian Movement</h2>
+            <blockquote class="partner-cta-quote">
+              “Partner with us, support our mission, and be part of a growing movement for Indo-Canadian cooperation.”
+            </blockquote>
+            <div class="partner-cta-actions">
+              <a href="register.html" class="btn btn-primary">Book an Exhibitor Stall</a>
+              <a href="register.html" class="btn btn-outline-light">Submit a Partnership Inquiry</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Site Footer -->
+  <footer id="contact" class="site-footer" aria-label="Footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Column 1: Brand -->
+        <div class="footer-col footer-brand-col">
+          <a href="index.html" class="footer-brand" aria-label="INDOCAN Heritage & Trade Foundation — Home">
+            <span class="footer-brand-name"><span class="footer-indo">INDO</span><span class="footer-can">CAN</span></span>
+            <span class="footer-brand-subtext">HERITAGE &amp; TRADE FOUNDATION</span>
+          </a>
+          <p class="footer-tagline">“Connecting Heritage. Building Tomorrow.”</p>
+          <p class="footer-mission">
+            Bringing India and Canada closer through bilateral trade, shared heritage, performing arts, education, and community-led initiatives.
+          </p>
+        </div>
+
+        <!-- Column 2: Quick Links -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="expos.html">17 Expos</a></li>
+            <li><a href="leadership.html">Leadership</a></li>
+            <li><a href="awards.html">Awards</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="register.html">Register</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Featured Pavilions -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Featured Pavilions</h3>
+          <ul class="footer-links">
+            <li><a href="expos.html">Clean Tech &amp; Renewable Energy</a></li>
+            <li><a href="expos.html">ICT, AI &amp; Digital Innovation</a></li>
+            <li><a href="expos.html">Food Festival</a></li>
+            <li><a href="expos.html">Bridal &amp; Fashion Show</a></li>
+            <li><a href="expos.html">The Great Kids Carnival</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Venue & Contact -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Venue &amp; Contact</h3>
+          <ul class="footer-contact-list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span><strong>Expo Venue:</strong> Century Gardens Recreation Centre, 340 Vodden Street E, Brampton, ON L6V 2N2</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+              <span><strong>Timing:</strong> 11:00 AM – 9:00 PM</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              <a href="mailto:info@indocan.org">info@indocan.org</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="2" y1="12" x2="22" y2="12"></line>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+              </svg>
+              <a href="https://www.indocan.org" target="_blank" rel="noopener noreferrer">www.indocan.org</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2026 INDOCAN Heritage &amp; Trade Foundation. All rights reserved.</p>
+        <p class="footer-note">Connecting Heritage. Building Tomorrow.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Gallery Photo Zoom Lightbox Modal -->
+  <div id="gallery-lightbox" class="cert-lightbox" role="dialog" aria-modal="true" aria-labelledby="gallery-lightbox-title" hidden>
+    <div class="cert-lightbox-dialog">
+      <button type="button" id="gallery-lightbox-close" class="cert-lightbox-close" aria-label="Close photo preview">&times;</button>
+
+      <div class="cert-lightbox-media">
+        <button type="button" id="gallery-lightbox-prev" class="lightbox-nav lightbox-prev" aria-label="Previous photo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </button>
+
+        <img id="gallery-lightbox-img" class="cert-lightbox-img" alt="">
+
+        <button type="button" id="gallery-lightbox-next" class="lightbox-nav lightbox-next" aria-label="Next photo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+      </div>
+
+      <div class="cert-lightbox-caption">
+        <div class="cert-lightbox-meta">
+          <span id="gallery-lightbox-tag" class="cert-year"></span>
+          <span id="gallery-lightbox-counter" class="cert-lightbox-counter">1 / 3</span>
+        </div>
+        <h3 id="gallery-lightbox-title" class="cert-lightbox-title"></h3>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Back-to-Top Button -->
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+</body>
+</html>

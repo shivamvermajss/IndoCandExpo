@@ -1,0 +1,948 @@
+/* ==========================================================================
+   INDOCAN Heritage & Trade Foundation — Responsive Breakpoints
+   Breakpoints: 1024px (Laptop/Tablet Landscape), 768px (Tablet), 480px (Mobile)
+   ========================================================================== */
+
+/* ---------- 1024px Breakpoint ---------- */
+@media (max-width: 1024px) {
+  .container {
+    padding-inline: 20px;
+  }
+
+  .section-padding {
+    padding-block: 64px;
+  }
+
+  h1 {
+    font-size: 2.5rem;
+  }
+
+  h2 {
+    font-size: 2rem;
+  }
+
+  h3 {
+    font-size: 1.375rem;
+  }
+
+  /* Header & Top Bar */
+  .top-bar {
+    font-size: 0.78rem;
+  }
+
+  .header-inner {
+    gap: 16px;
+  }
+
+  .nav-links {
+    gap: 18px;
+  }
+
+  .nav-link {
+    font-size: 0.9375rem;
+  }
+
+  .header-cta .btn {
+    padding: 11px 20px;
+    font-size: 0.9rem;
+  }
+
+  .brand-logo {
+    margin-right: 16px;
+  }
+
+  .logo-img {
+    height: 58px;
+    transform: scale(1.12);
+  }
+
+  .site-header.scrolled .logo-img {
+    height: 52px;
+    transform: scale(1.1);
+  }
+
+  /* Hero Banner & Bottom Event Bar 2x2 */
+  .hero-section {
+    min-height: 540px;
+    padding-block: 60px 22px;
+  }
+
+  .hero-banner-content {
+    margin-bottom: 96px;
+  }
+
+  .hero-event-bar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hero-event-item {
+    border-right: none;
+  }
+
+  .hero-event-item:nth-child(odd) {
+    border-right: 1px solid rgba(255, 255, 255, 0.15);
+  }
+
+  .hero-event-item:nth-child(-n+2) {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  }
+
+  .highlight-item {
+    padding: 22px 16px;
+  }
+
+  /* About & Focus Areas */
+  .about-grid {
+    gap: 2rem;
+  }
+
+  .focus-card {
+    flex: 0 1 calc((100% - 24px) / 2);
+  }
+
+  /* 17 Expos Grid */
+  .expo-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* Leadership Timeline (5 -> 2 col with centered 5th) */
+  .journey-timeline {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 20px;
+  }
+
+  .journey-timeline .timeline-step:last-child {
+    grid-column: 1 / -1;
+    max-width: 420px;
+    width: 100%;
+    justify-self: center;
+  }
+
+  .journey-timeline::before {
+    display: none;
+  }
+
+  /* About Audience Grid 2x2 */
+  .audience-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* Brand Identity */
+  .brand-identity-grid {
+    gap: 2rem;
+  }
+
+  .leader-card {
+    padding: 28px 26px;
+  }
+
+  /* Awards & Certificates (4 -> 3) & Honours (3 -> 2) */
+  .certificates-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .awards-honours-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* Gallery & Sponsorship Tiers 2-col */
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sponsor-tiers-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+
+  .tier-card.featured {
+    transform: none;
+  }
+
+  .tier-card.featured:hover {
+    transform: translateY(-4px);
+  }
+
+  .sponsor-tiers-grid .tier-card:last-child {
+    grid-column: 1 / -1;
+    max-width: 520px;
+    width: 100%;
+    justify-self: center;
+  }
+
+  /* Registration Grid */
+  .register-grid {
+    gap: 1.5rem;
+  }
+
+  .register-form-card,
+  .venue-info-card {
+    padding: 26px 24px;
+  }
+
+  /* Footer 2x2 Grid */
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2.25rem 2rem;
+  }
+
+  /* Home Overview Grid 2-col */
+  .overview-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* Home Showcase Grids */
+  .featured-pavilions-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .recognition-cta-strip {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 30px;
+  }
+
+  .recognition-cta-actions {
+    width: 100%;
+  }
+}
+
+/* ---------- 768px Breakpoint ---------- */
+@media (max-width: 768px) {
+  .container {
+    padding-inline: 18px;
+  }
+
+  .section-padding {
+    padding-block: 52px;
+  }
+
+  .section-header {
+    margin-bottom: 36px;
+  }
+
+  h1 {
+    font-size: 2.125rem;
+  }
+
+  h2 {
+    font-size: 1.75rem;
+  }
+
+  h3 {
+    font-size: 1.25rem;
+  }
+
+  h4 {
+    font-size: 1.125rem;
+  }
+
+  .btn {
+    padding: 12px 22px;
+    font-size: 0.9375rem;
+  }
+
+  /* Compact Top Bar on Mobile */
+  .top-bar {
+    font-size: 0.72rem;
+  }
+
+  .top-bar-inner {
+    justify-content: center;
+    text-align: center;
+    flex-wrap: wrap;
+    gap: 4px 14px;
+    padding-block: 6px;
+  }
+
+  .top-bar-left {
+    justify-content: center;
+    gap: 4px 12px;
+  }
+
+  .top-bar-divider {
+    display: none;
+  }
+
+  .top-bar-icon {
+    width: 12px;
+    height: 12px;
+  }
+
+  /* Mobile Header Switch */
+  .header-inner {
+    height: 70px;
+    padding-block: 0;
+  }
+
+  .site-header.scrolled .header-inner {
+    height: 64px;
+    padding-block: 0;
+  }
+
+  .brand-logo {
+    margin-right: 0;
+  }
+
+  .logo-img {
+    height: 54px;
+    transform: scale(1.1);
+  }
+
+  .site-header.scrolled .logo-img {
+    height: 48px;
+    transform: scale(1.08);
+  }
+
+  .desktop-nav,
+  .header-cta {
+    display: none;
+  }
+
+  .mobile-menu-toggle {
+    display: inline-flex;
+  }
+
+  /* Hero Banner Tablet */
+  .hero-section {
+    min-height: auto;
+    padding-block: 56px 20px;
+  }
+
+  .hero-banner-content {
+    margin-bottom: 64px;
+  }
+
+  .hero-event-item {
+    padding: 0.65rem 1rem;
+  }
+
+  .highlights-band {
+    padding-block: 2rem;
+  }
+
+  .highlights-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .highlight-item {
+    padding: 20px 16px;
+    border-right: none;
+  }
+
+  .highlight-item:nth-child(odd) {
+    border-right: 1px solid var(--color-border);
+  }
+
+  .highlight-item:nth-child(-n+2) {
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  /* About Stack */
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 2.25rem;
+  }
+
+  .brand-identity-grid {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .brand-showcase-frame {
+    padding: 32px 24px;
+  }
+
+  .impact-quote {
+    font-size: 1.125rem;
+    padding: 18px 20px;
+  }
+
+  .focus-card {
+    padding: 26px 22px;
+  }
+
+  /* Expos CTA Stack */
+  .expo-cta-strip {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 24px;
+  }
+
+  /* Leadership Stack */
+  .leadership-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .journey-timeline-wrap {
+    margin-top: 48px;
+  }
+
+  .journey-title {
+    font-size: 1.625rem;
+  }
+
+  /* Sponsorship Tiers Stack */
+  .sponsor-tiers-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .sponsor-tiers-grid .tier-card:last-child {
+    grid-column: auto;
+    max-width: none;
+  }
+
+  /* Gallery Recognitions & Partner CTA */
+  .gallery-recognitions-strip {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 22px 20px;
+  }
+
+  .partner-cta-band {
+    padding: 42px 24px;
+  }
+
+  .partner-cta-title {
+    font-size: 1.75rem;
+  }
+
+  .partner-cta-quote {
+    font-size: 1.125rem;
+  }
+
+  /* Registration & Form Row Stack */
+  .register-grid,
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  /* Inner Page Banner */
+  .page-banner {
+    padding: 2.65rem 0 2.25rem;
+  }
+
+  .page-banner::before {
+    width: 210px;
+    height: 130px;
+    right: -24px;
+    opacity: 0.05;
+  }
+
+  .page-banner-title {
+    font-size: 2.125rem;
+  }
+
+  /* Certificates Grid 2-col on Tablet */
+  .certificates-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* Home Showcase Stacks */
+  .cepa-grid,
+  .home-leaders-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .cepa-card,
+  .home-leader-card {
+    padding: 26px 24px;
+  }
+
+  .recognition-cta-content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+}
+
+/* ---------- 640px Breakpoint ---------- */
+@media (max-width: 640px) {
+  .expo-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .expo-filters {
+    gap: 8px;
+  }
+
+  .expo-filter-btn {
+    padding: 9px 14px;
+    font-size: 0.84375rem;
+  }
+
+  /* Honours 1-col & Compact Lightbox */
+  .awards-honours-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .cert-lightbox {
+    padding: 14px;
+  }
+
+  .cert-lightbox-media {
+    padding: 14px 48px;
+  }
+
+  .lightbox-nav {
+    width: 36px;
+    height: 36px;
+  }
+
+  .lightbox-nav svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .lightbox-prev {
+    left: 6px;
+  }
+
+  .lightbox-next {
+    right: 6px;
+  }
+
+  .cert-lightbox-caption {
+    padding: 14px 16px 18px;
+  }
+
+  .cert-lightbox-title {
+    font-size: 1.0625rem;
+  }
+
+  /* Gallery 1-col */
+  .gallery-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .gallery-filters {
+    gap: 8px;
+  }
+
+  .gallery-filter-btn {
+    padding: 9px 14px;
+    font-size: 0.84375rem;
+  }
+
+  /* Footer Stack & Bottom Bar */
+  .site-footer {
+    padding-top: 52px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding-bottom: 36px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    gap: 8px;
+    padding-block: 18px;
+  }
+
+  /* Home Overview Grid 1-col */
+  .overview-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .featured-pavilions-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  /* Hero Bottom Event Bar 1-col */
+  .hero-event-bar {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-event-item,
+  .hero-event-item:nth-child(odd) {
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  }
+
+  .hero-event-item:last-child {
+    border-bottom: none;
+  }
+}
+
+/* ---------- 480px Breakpoint ---------- */
+@media (max-width: 480px) {
+  .container {
+    padding-inline: 16px;
+  }
+
+  .section-padding {
+    padding-block: 44px;
+  }
+
+  .section-header {
+    margin-bottom: 28px;
+  }
+
+  .section-header p {
+    font-size: 0.96875rem;
+  }
+
+  h1 {
+    font-size: 1.75rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  h3 {
+    font-size: 1.125rem;
+  }
+
+  h4 {
+    font-size: 1rem;
+  }
+
+  /* Ultra-compact Top Bar & Brand on Small Mobile */
+  .top-bar-timing {
+    display: none;
+  }
+
+  .brand-name {
+    font-size: 1.375rem;
+  }
+
+  .brand-subtext {
+    font-size: 0.5625rem;
+    letter-spacing: 0.11em;
+  }
+
+  .header-inner {
+    height: 64px;
+    padding-block: 0;
+  }
+
+  .site-header.scrolled .header-inner {
+    height: 60px;
+    padding-block: 0;
+  }
+
+  .logo-img {
+    height: 48px;
+    transform: scale(1.08);
+  }
+
+  .site-header.scrolled .logo-img {
+    height: 44px;
+    transform: scale(1.06);
+  }
+
+  /* Mobile Hero Fit */
+  .hero-section {
+    padding-block: 48px 18px;
+  }
+
+  .hero-banner-content {
+    margin-bottom: 40px;
+  }
+
+  .hero-badge {
+    font-size: 0.7rem;
+    padding: 6px 12px;
+  }
+
+  .hero-title {
+    font-size: 1.9375rem;
+  }
+
+  .hero-subtitle {
+    font-size: 0.96875rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .hero-trust-strip {
+    gap: 8px 14px;
+    font-size: 0.8125rem;
+  }
+
+  .hero-trust-dot {
+    display: none;
+  }
+
+  .hero-card {
+    padding: 20px 16px;
+  }
+
+  .countdown-grid {
+    gap: 6px;
+  }
+
+  .countdown-box {
+    padding: 10px 4px;
+    border-radius: var(--radius-sm);
+  }
+
+  .countdown-value {
+    font-size: 1.375rem;
+  }
+
+  .countdown-label {
+    font-size: 0.625rem;
+    letter-spacing: 0.04em;
+  }
+
+  .highlights-band {
+    padding-block: 1.75rem;
+  }
+
+  .highlight-item {
+    padding: 18px 12px;
+  }
+
+  .highlight-value {
+    font-size: 1.625rem;
+  }
+
+  .highlight-label {
+    font-size: 0.8125rem;
+  }
+
+  /* Focus Areas Single Column */
+  .nation-bridge-card {
+    padding: 22px 20px;
+  }
+
+  .focus-grid {
+    gap: 16px;
+  }
+
+  .focus-card {
+    flex: 0 1 100%;
+    padding: 24px 20px;
+  }
+
+  .expo-card {
+    padding: 20px;
+  }
+
+  .expo-cta-strip {
+    padding: 20px;
+    align-items: stretch;
+    text-align: center;
+  }
+
+  .expo-cta-btn {
+    width: 100%;
+  }
+
+  /* Leadership & Timeline Mobile */
+  .leader-card {
+    padding: 22px 20px;
+  }
+
+  .leader-header {
+    gap: 14px;
+  }
+
+  .leader-photo-wrap {
+    width: 74px;
+    height: 74px;
+  }
+
+  .leader-initials {
+    font-size: 1.375rem;
+  }
+
+  .leader-name {
+    font-size: 1.3125rem;
+  }
+
+  .journey-timeline {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding-left: 18px;
+    border-left: 3px solid rgba(185, 132, 53, 0.45);
+  }
+
+  .journey-timeline .timeline-step:last-child {
+    grid-column: auto;
+    max-width: none;
+  }
+
+  .audience-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .timeline-step {
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .timeline-card {
+    text-align: left;
+    padding: 18px 16px;
+  }
+
+  .cert-body {
+    padding: 16px;
+  }
+
+  /* Certificates Grid 1-col on Small Mobile */
+  .certificates-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .cert-lightbox-fallback {
+    min-height: 220px;
+    padding: 24px 16px;
+  }
+
+  .cert-fallback-title {
+    font-size: 1.125rem;
+  }
+
+  .tier-card {
+    padding: 26px 22px;
+  }
+
+  .gallery-recognitions-strip {
+    text-align: center;
+    align-items: stretch;
+  }
+
+  .gallery-recognitions-btn {
+    width: 100%;
+  }
+
+  .partner-cta-band {
+    padding: 36px 20px;
+  }
+
+  .partner-cta-title {
+    font-size: 1.5rem;
+  }
+
+  .partner-cta-quote {
+    font-size: 1rem;
+  }
+
+  .partner-cta-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .partner-cta-actions .btn {
+    width: 100%;
+  }
+
+  /* Registration Mobile */
+  .register-form-card,
+  .venue-info-card {
+    padding: 22px 18px;
+  }
+
+  .reg-tabs {
+    grid-template-columns: 1fr;
+  }
+
+  .toast-container {
+    right: 16px;
+    left: 16px;
+    bottom: 16px;
+    max-width: none;
+  }
+
+  .back-to-top {
+    right: 16px;
+    bottom: 92px;
+    width: 42px;
+    height: 42px;
+  }
+
+  .page-banner {
+    padding: 2.25rem 0 2rem;
+  }
+
+  .page-banner::before {
+    display: none;
+  }
+
+  .page-banner-title {
+    font-size: 1.75rem;
+  }
+
+  .page-banner-subtitle {
+    font-size: 0.95rem;
+  }
+
+  .overview-card {
+    padding: 22px 20px;
+  }
+
+  /* Home Showcase Mobile */
+  .cepa-card,
+  .home-leader-card {
+    padding: 22px 18px;
+  }
+
+  .anatomy-row {
+    padding: 18px 16px;
+    gap: 14px;
+  }
+
+  .home-leader-top {
+    flex-direction: column;
+    text-align: center;
+    gap: 14px;
+  }
+
+  .home-leader-pills {
+    justify-content: center;
+  }
+
+  .home-leader-card .leader-initials {
+    font-size: 1.45rem;
+  }
+
+  .recognition-cta-strip {
+    padding: 24px 18px;
+    text-align: center;
+  }
+
+  .recognition-cta-content {
+    align-items: center;
+  }
+
+  .recognition-cta-title {
+    font-size: 1.4375rem;
+  }
+
+  .recognition-cta-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .recognition-cta-actions .btn {
+    width: 100%;
+  }
+
+  .section-cta-center .btn {
+    width: 100%;
+  }
+}
