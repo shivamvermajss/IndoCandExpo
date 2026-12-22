@@ -4222,10 +4222,11 @@ section[id] {
   background-color: #012973;
   background-image:
     radial-gradient(circle at 85% 30%, rgba(185, 132, 53, 0.16), transparent 55%),
-    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 21, 64, 0.92) 0%, rgba(0, 21, 64, 0.58) 38%, rgba(0, 21, 64, 0) 76%),
+    linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
     linear-gradient(125deg, #001540 0%, #012973 60%, #06358A 100%);
-  background-size: 100% 100%, 48px 48px, 48px 48px, 100% 100%;
+  background-size: 100% 100%, 100% 100%, 48px 48px, 48px 48px, 100% 100%;
   color: var(--color-white);
   border-bottom: none;
 }
@@ -4235,15 +4236,15 @@ section[id] {
   content: '';
   position: absolute;
   top: 50%;
-  right: clamp(1rem, 5vw, 4rem);
-  width: min(360px, 42vw);
-  height: 220px;
+  right: clamp(0.75rem, 4vw, 3.5rem);
+  width: min(440px, 46vw);
+  height: 268px;
   transform: translateY(-50%);
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 220' fill='none'%3E%3Ccircle cx='180' cy='110' r='78' stroke='%23FFFFFF' stroke-width='1.5' stroke-dasharray='4 6'/%3E%3Ccircle cx='180' cy='110' r='54' stroke='%23F5C35B' stroke-width='1.4'/%3E%3Cellipse cx='180' cy='110' rx='26' ry='54' stroke='%23F5C35B' stroke-width='1.2'/%3E%3Cline x1='126' y1='110' x2='234' y2='110' stroke='%23F5C35B' stroke-width='1.2'/%3E%3Cpath d='M134 84C152 93 208 93 226 84M134 136C152 127 208 127 226 136' stroke='%23F5C35B' stroke-width='1.1'/%3E%3Cpath d='M180 110C148 64 96 42 58 64C22 85 22 135 58 156C96 178 148 156 180 110C212 64 264 42 302 64C338 85 338 135 302 156C264 178 212 156 180 110Z' stroke='%23FFFFFF' stroke-width='2.4'/%3E%3Ccircle cx='88' cy='110' r='24' stroke='%23FFFFFF' stroke-width='1.5'/%3E%3Cg stroke='%23FFFFFF' stroke-width='1'%3E%3Cline x1='88' y1='86' x2='88' y2='134'/%3E%3Cline x1='64' y1='110' x2='112' y2='110'/%3E%3Cline x1='71' y1='93' x2='105' y2='127'/%3E%3Cline x1='105' y1='93' x2='71' y2='127'/%3E%3Cline x1='79' y1='88' x2='97' y2='132'/%3E%3Cline x1='97' y1='88' x2='79' y2='132'/%3E%3Cline x1='66' y1='101' x2='110' y2='119'/%3E%3Cline x1='110' y1='101' x2='66' y2='119'/%3E%3C/g%3E%3Cpath d='M272 86L278 102L294 98L285 112L298 119L283 125L288 135L272 130L272 140L268 130L254 135L259 125L244 119L257 112L248 98L264 102Z' stroke='%23F5C35B' stroke-width='1.5' stroke-linejoin='round'/%3E%3C/svg%3E");
   background-repeat: no-repeat;
   background-position: right center;
   background-size: contain;
-  opacity: 0.08;
+  opacity: 0.14;
   pointer-events: none;
   user-select: none;
   overflow: hidden;

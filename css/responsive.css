@@ -425,10 +425,10 @@
   }
 
   .page-banner::before {
-    width: 210px;
-    height: 130px;
+    width: 240px;
+    height: 148px;
     right: -24px;
-    opacity: 0.05;
+    opacity: 0.08;
   }
 
   .page-banner-title {
