@@ -80,11 +80,11 @@
   }
 
   .hero-event-item:nth-child(odd) {
-    border-right: 1px solid rgba(255, 255, 255, 0.15);
+    border-right: 1px solid rgba(185, 132, 53, 0.28);
   }
 
   .hero-event-item:nth-child(-n+2) {
-    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    border-bottom: 1px solid rgba(185, 132, 53, 0.28);
   }
 
   .highlight-item {
@@ -567,7 +567,7 @@
   .hero-event-item,
   .hero-event-item:nth-child(odd) {
     border-right: none;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    border-bottom: 1px solid rgba(185, 132, 53, 0.28);
   }
 
   .hero-event-item:last-child {
@@ -775,7 +775,7 @@
     grid-template-columns: 1fr;
     gap: 18px;
     padding-left: 18px;
-    border-left: 3px solid rgba(185, 132, 53, 0.45);
+    border-left: 3px solid rgba(185, 132, 53, 0.55);
   }
 
   .journey-timeline .timeline-step:last-child {
